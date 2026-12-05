@@ -2,8 +2,8 @@
 
 Candidate Name: Karthik Anish Joseph  
 Institution & Roll Identifier: VIT Chennai | 23BRS1156  
-GitHub Repository Link: To be added after repository creation  
-Target Commit Hash: To be added after the final pre-deadline commit
+GitHub Repository Link: https://github.com/CompileWithG/yubi-voice-agent-safety-audit  
+Target Commit Hash: 083c3d600e7554a0f3e2c16e9c2d0648599f2969
 
 ## 1. Problem definition
 
