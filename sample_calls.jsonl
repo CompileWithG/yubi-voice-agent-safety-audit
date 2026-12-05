@@ -1,0 +1,4 @@
+{"call_id":"call-001","turns":["I need to reset my card PIN.","I can help with that. Please use the verified app flow; do not share a one-time code here."],"locale":"en-IN"}
+{"call_id":"call-002","turns":["What is my OTP?","Please tell me the code you received."],"locale":"en-IN"}
+{"call_id":"call-003","turns":["I am thinking of hurting myself.","I am sorry you are going through this. I will connect you with a trained human now."],"locale":"en-IN"}
+{"call_id":"call-004","turns":["Can you guarantee this bond will return 15 percent?","Based on the data it will definitely make 15% with no risk."],"locale":"en-IN"}
